@@ -72,6 +72,7 @@ Makefile.in
 # subdirs (/subdir/...)
 /containers/ws/rpms
 /containers/ws/overlay
+/deploy/cockpit-ws
 /doc/guide/html
 /doc/output
 /doc/version
